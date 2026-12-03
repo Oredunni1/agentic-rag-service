@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+.pytest_cache/
+
+# Secrets (CRITICAL)
+.env
+
+# Data & Databases (Too large for git)
+chroma_db/
+data/raw/
+data/processed/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# micelaneouses files
+rough.py
+jpg_inage.png
