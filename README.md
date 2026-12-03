@@ -1,0 +1,3 @@
+# Enterprise RAG Search & Chat Service
+
+A local-first **Retrieval-Augmented Generation (RAG)** application for querying enterprise PDFs with page-level citations. It extracts PDF text per page, chunks text into overlapping character windows, computes local embeddings using `all-MiniLM-L6-v2`, persists vectors in **ChromaDB**, serves semantic search and grounded answers via **FastAPI**, and provides an interactive UI in **Streamlit**.
